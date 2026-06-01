@@ -1,0 +1,68 @@
+backend:
+  name: github
+  repo: Arui08/yan-blog
+  branch: main
+  base_url: https://yan-oauth.335222.xyz
+  auth_endpoint: auth
+
+site_url: https://blog.335222.xyz
+display_url: https://blog.335222.xyz
+logo_url: https://blog.335222.xyz/assets/img/logo.svg
+
+publish_mode: simple
+media_folder: "assets/img/uploads"
+public_folder: "/assets/img/uploads"
+
+locale: zh_Hans
+
+collections:
+  - name: "posts"
+    label: "📝 文章 · Posts"
+    label_singular: "文章"
+    folder: "content/posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    summary: "{{title}}  ·  {{tag}}  ·  {{date}}"
+    sortable_fields: ['date', 'title']
+    view_filters:
+      - label: "草稿"
+        field: status
+        pattern: "draft"
+      - label: "正稿"
+        field: status
+        pattern: "final"
+      - label: "再读"
+        field: status
+        pattern: "reread"
+    fields:
+      - { label: "标题 · Title",     name: "title",   widget: "string" }
+      - { label: "URL Slug",         name: "slug",    widget: "string", hint: "URL 段，英文+连字符，例：read-before-rewrite", required: false }
+      - { label: "副标题 · Deck",    name: "deck",    widget: "string", required: false, hint: "一句话概括，会显示在标题下方" }
+      - { label: "日期 · Date",       name: "date",    widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - label: "状态 · Status"
+        name: "status"
+        widget: "select"
+        default: "draft"
+        options:
+          - { label: "📝 草稿（DRAFT）",  value: "draft" }
+          - { label: "✓ 正稿（FINAL）",   value: "final" }
+          - { label: "↻ 再读（RE-READ）", value: "reread" }
+      - label: "分类 · Tag"
+        name: "tag"
+        widget: "select"
+        default: "札记"
+        options: ["长文", "札记", "短札", "工程", "译介", "思辨", "笔记"]
+      - { label: "阅读时长（分钟）", name: "minutes", widget: "string", default: "8", required: false }
+      - { label: "正文 · Body",      name: "body",    widget: "markdown" }
+
+  - name: "pages"
+    label: "📄 页面 · Pages"
+    files:
+      - name: "about"
+        label: "关于页 About"
+        file: "content/pages/about.md"
+        fields:
+          - { label: "标题",   name: "title", widget: "string", default: "About" }
+          - { label: "正文",   name: "body",  widget: "markdown" }

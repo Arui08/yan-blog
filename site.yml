@@ -1,0 +1,21 @@
+name: "Arui's Atelier"
+name_cn: "工坊"
+tagline_en: "A handcrafted reader's notebook"
+tagline_cn: "一本手做的读者笔记"
+description: "Arui 的个人博客 — 写慢字，读旧书，做新事。"
+url: "https://blog.335222.xyz"
+author:
+  name: "Arui"
+  bio: "做软件的，业余写写字。在这里收纳一些写下来三个月之后我自己还愿意再读一遍的东西。"
+  email: "arui90287@gmail.com"
+  location: "上海"
+nav:
+  - { label: "Home",     cn: "首页",   path: "/" }
+  - { label: "Writing",  cn: "文录",   path: "/archive.html" }
+  - { label: "About",    cn: "关于",   path: "/about.html" }
+social:
+  - { label: "Email",    val: "arui90287@gmail.com", url: "mailto:arui90287@gmail.com" }
+  - { label: "RSS",      val: "/feed.xml",          url: "/feed.xml" }
+  - { label: "GitHub",   val: "@Arui08",            url: "https://github.com/Arui08" }
+  - { label: "Notebook", val: "blog.335222.xyz",    url: "/" }
+copyright_year: 2026

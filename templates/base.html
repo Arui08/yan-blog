@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:type" content="{{OG_TYPE}}">
+<meta property="og:url" content="{{URL}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Caveat:wght@400;500;700&family=Noto+Serif+SC:wght@400;500;700;900&family=Ma+Shan+Zheng&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="alternate" type="application/rss+xml" title="{{SITE_NAME}}" href="/feed.xml">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f5f0e6'/%3E%3Crect x='4' y='4' width='56' height='56' fill='none' stroke='%232a221c' stroke-width='3'/%3E%3Crect x='8' y='8' width='48' height='48' fill='none' stroke='%232a221c' stroke-width='1'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%232a221c' font-family='Georgia,serif' font-style='italic' font-weight='500'%3EA.%3C/text%3E%3C/svg%3E">
+{{HEAD_EXTRA}}
+</head>
+<body>
+
+{{PROGRESS}}
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <span class="brand-mark">A.</span>
+      <span class="brand-text">
+        <span class="main">Arui's Atelier</span>
+        <span class="sub">handcrafted notebook</span>
+      </span>
+    </a>
+    <nav class="nav">
+      {{NAV}}
+      <button class="theme-toggle" data-toggle-theme aria-label="切换主题">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke-linecap="round"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke-linejoin="round"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main>
+{{CONTENT}}
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="colophon">
+        <h5>About this notebook</h5>
+        <p>《<em>Arui's Atelier</em>》是一本手做的读者笔记，由 Arui 维护。版面以衬线为骨，手写为肉，留白为礼。所有文字采用 CC BY-NC 4.0 协议，欢迎非商业转载。</p>
+      </div>
+      <div>
+        <h5>Pages</h5>
+        <ul>
+          <li><a href="/">首页 · Home</a></li>
+          <li><a href="/archive.html">文录 · Writing</a></li>
+          <li><a href="/about.html">关于 · About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Reach me</h5>
+        <ul>
+          <li><a href="mailto:arui90287@gmail.com">Email</a></li>
+          <li><a href="https://github.com/Arui08">GitHub</a></li>
+          <li><a href="/feed.xml">RSS Feed</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Subscribe</h5>
+        <ul>
+          <li><a href="/feed.xml">订阅 RSS</a></li>
+          <li><a href="mailto:arui90287@gmail.com?subject=订阅 Arui's Atelier">邮件订阅</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-rule">
+      <span>© 2026 · Arui's Atelier — All thoughts in progress.</span>
+      <span>Set in Cormorant Garamond · Caveat · Noto Serif SC</span>
+      <span data-stamp></span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
